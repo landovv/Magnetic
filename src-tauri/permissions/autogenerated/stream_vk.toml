@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-stream-vk"
+description = "Enables the stream_vk command without any pre-configured scope."
+commands.allow = ["stream_vk"]
+
+[[permission]]
+identifier = "deny-stream-vk"
+description = "Denies the stream_vk command without any pre-configured scope."
+commands.deny = ["stream_vk"]

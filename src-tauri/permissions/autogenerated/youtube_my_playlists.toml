@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-youtube-my-playlists"
+description = "Enables the youtube_my_playlists command without any pre-configured scope."
+commands.allow = ["youtube_my_playlists"]
+
+[[permission]]
+identifier = "deny-youtube-my-playlists"
+description = "Denies the youtube_my_playlists command without any pre-configured scope."
+commands.deny = ["youtube_my_playlists"]

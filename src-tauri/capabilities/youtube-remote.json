@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/remote-schema.json",
+  "identifier": "youtube-remote",
+  "description": "IPC bridge for the hidden YouTube window: the signed-in user's playlists are listed from inside their own session",
+  "windows": ["youtube-data"],
+  "remote": {
+    "urls": ["https://www.youtube.com/*"]
+  },
+  "permissions": ["core:default", "allow-ya-bridge"]
+}

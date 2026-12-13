@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-yandex-probe"
+description = "Enables the yandex_probe command without any pre-configured scope."
+commands.allow = ["yandex_probe"]
+
+[[permission]]
+identifier = "deny-yandex-probe"
+description = "Denies the yandex_probe command without any pre-configured scope."
+commands.deny = ["yandex_probe"]

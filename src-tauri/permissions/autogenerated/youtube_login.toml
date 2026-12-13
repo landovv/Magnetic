@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-youtube-login"
+description = "Enables the youtube_login command without any pre-configured scope."
+commands.allow = ["youtube_login"]
+
+[[permission]]
+identifier = "deny-youtube-login"
+description = "Denies the youtube_login command without any pre-configured scope."
+commands.deny = ["youtube_login"]

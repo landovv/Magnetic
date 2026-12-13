@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-yandex-wave"
+description = "Enables the yandex_wave command without any pre-configured scope."
+commands.allow = ["yandex_wave"]
+
+[[permission]]
+identifier = "deny-yandex-wave"
+description = "Denies the yandex_wave command without any pre-configured scope."
+commands.deny = ["yandex_wave"]

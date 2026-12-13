@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-ya-bridge"
+description = "Enables the ya_bridge command without any pre-configured scope."
+commands.allow = ["ya_bridge"]
+
+[[permission]]
+identifier = "deny-ya-bridge"
+description = "Denies the ya_bridge command without any pre-configured scope."
+commands.deny = ["ya_bridge"]

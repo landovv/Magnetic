@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/remote-schema.json",
+  "identifier": "yandex-remote",
+  "description": "IPC bridge for the hidden Yandex Music window: playlist data is fetched inside the listener's own session, so Yandex's anti-bot sees the real browser",
+  "windows": ["yandex-data", "yandex-login"],
+  "remote": {
+    "urls": ["https://music.yandex.ru/*", "https://passport.yandex.ru/*"]
+  },
+  "permissions": ["core:default", "allow-ya-bridge"]
+}

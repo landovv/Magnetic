@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-yandex-my-playlists"
+description = "Enables the yandex_my_playlists command without any pre-configured scope."
+commands.allow = ["yandex_my_playlists"]
+
+[[permission]]
+identifier = "deny-yandex-my-playlists"
+description = "Denies the yandex_my_playlists command without any pre-configured scope."
+commands.deny = ["yandex_my_playlists"]

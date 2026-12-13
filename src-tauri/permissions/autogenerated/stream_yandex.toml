@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-stream-yandex"
+description = "Enables the stream_yandex command without any pre-configured scope."
+commands.allow = ["stream_yandex"]
+
+[[permission]]
+identifier = "deny-stream-yandex"
+description = "Denies the stream_yandex command without any pre-configured scope."
+commands.deny = ["stream_yandex"]

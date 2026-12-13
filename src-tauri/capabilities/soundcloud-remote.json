@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/remote-schema.json",
+  "identifier": "soundcloud-remote",
+  "description": "IPC bridge for the hidden SoundCloud window: the signed-in listener's playlists and stream urls are fetched from inside their own session",
+  "windows": ["soundcloud-data"],
+  "remote": {
+    "urls": ["https://soundcloud.com/*"]
+  },
+  "permissions": ["core:default", "allow-ya-bridge"]
+}

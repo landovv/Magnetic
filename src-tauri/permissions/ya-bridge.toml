@@ -1,0 +1,6 @@
+"$schema" = "schemas/schema.json"
+
+[[permission]]
+identifier = "allow-ya-bridge"
+description = "Lets the hidden Yandex Music window report fetched playlist data back to the app."
+commands.allow = ["ya_bridge"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-yandex-logout"
+description = "Enables the yandex_logout command without any pre-configured scope."
+commands.allow = ["yandex_logout"]
+
+[[permission]]
+identifier = "deny-yandex-logout"
+description = "Denies the yandex_logout command without any pre-configured scope."
+commands.deny = ["yandex_logout"]

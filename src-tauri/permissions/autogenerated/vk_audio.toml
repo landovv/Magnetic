@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-vk-audio"
+description = "Enables the vk_audio command without any pre-configured scope."
+commands.allow = ["vk_audio"]
+
+[[permission]]
+identifier = "deny-vk-audio"
+description = "Denies the vk_audio command without any pre-configured scope."
+commands.deny = ["vk_audio"]

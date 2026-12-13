@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/remote-schema.json",
+  "identifier": "spotify-remote",
+  "description": "IPC bridge for the hidden Spotify window: the signed-in listener's playlists are listed from inside their own session",
+  "windows": ["spotify-data"],
+  "remote": {
+    "urls": ["https://open.spotify.com/*"]
+  },
+  "permissions": ["core:default", "allow-ya-bridge"]
+}

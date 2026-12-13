@@ -1,0 +1,122 @@
+/* Volna design tokens.
+   Direction: a desktop player for a personal record shelf, warm and unhurried.
+   World: analog listening, paper sleeves, one amber signal lamp.
+   Dark and light are both derived from the same warm neutral ramp. */
+
+:root {
+  color-scheme: dark;
+
+  /* warm neutral ramp, dark */
+  --bg-deepest: #121110;
+  --bg: #161513;
+  --surface: #1c1a18;
+  --raised: #242220;
+  --raised-hi: #2c2926;
+  --hairline: rgba(239, 233, 222, 0.08);
+  --hairline-hi: rgba(239, 233, 222, 0.15);
+  --shadow-float: 0 18px 44px rgba(0, 0, 0, 0.5);
+
+  /* three text roles */
+  --text: #efe9de;
+  --text-2: #aaa398;
+  --text-3: #8a847a;
+
+  /* accent, overwritten at runtime from settings */
+  --accent: #e0a24c;
+  --accent-ink: #1a1206;
+  --accent-soft: rgba(224, 162, 76, 0.15);
+  --accent-strong: #e0a24c;
+
+  --positive: #6fbf8f;
+  --negative: #e0766a;
+
+  /* liked tracks: always a clear red, never the amber accent */
+  --like: #e5484d;
+
+  /* play button that sits on top of a cover: stays bright in either theme */
+  --play-bg: #f4efe6;
+  --play-ink: #17130d;
+
+  /* radii: base values, --r-* recomputed from settings.radius */
+  --r-xs: 4px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 18px;
+  --r-xl: 22px;
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --fast: 140ms;
+  --base: 180ms;
+  --enter: 340ms;
+
+  /* type */
+  --font-ui: "Onest Variable", "Golos Text Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+
+  /* layout */
+  --sidebar: 264px;
+  --topbar: 56px;
+  --player: 92px;
+
+  /* density, overridden by [data-density] */
+  --row-h: 52px;
+  --nav-h: 36px;
+  --view-pad: 32px;
+  --view-pad-top: 28px;
+  --card-gap: 18px;
+  --card-row-gap: 20px;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-deepest: #efe9df;
+  --bg: #f6f3ec;
+  --surface: #fdfbf7;
+  --raised: #ece5d9;
+  --raised-hi: #e2dace;
+  --hairline: rgba(31, 27, 22, 0.1);
+  --hairline-hi: rgba(31, 27, 22, 0.18);
+  --shadow-float: 0 16px 40px rgba(45, 34, 22, 0.16);
+
+  --text: #201b15;
+  --text-2: #5e554a;
+  --text-3: #837868;
+
+  --positive: #16a34a;
+  --negative: #dc2626;
+  --like: #dc2626;
+
+  --play-bg: #fbfaf6;
+  --play-ink: #17130d;
+}
+
+[data-density="compact"] {
+  --row-h: 44px;
+  --nav-h: 32px;
+  --view-pad: 22px;
+  --view-pad-top: 20px;
+  --card-gap: 14px;
+  --card-row-gap: 14px;
+}
+
+[data-density="roomy"] {
+  --row-h: 60px;
+  --nav-h: 42px;
+  --view-pad: 40px;
+  --view-pad-top: 40px;
+  --card-gap: 24px;
+  --card-row-gap: 28px;
+}
+
+[data-motion="reduced"] {
+  --enter: 1ms;
+  --base: 1ms;
+  --fast: 1ms;
+}
+
+[data-motion="reduced"] * {
+  animation-duration: 1ms !important;
+  transition-duration: 1ms !important;
+}
